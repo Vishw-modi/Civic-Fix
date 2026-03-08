@@ -31,7 +31,12 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
 .env*.local
+
+# Agent/AI tools
+.agent/
+.gemini/
 
 # typescript
 *.tsbuildinfo
