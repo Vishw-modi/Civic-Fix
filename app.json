@@ -16,7 +16,7 @@
       "supportsTablet": true,
       "bundleIdentifier": "com.civicfix.app",
       "config": {
-        "googleMapsApiKey": "YOUR_IOS_GOOGLE_MAPS_KEY"
+        "googleMapsApiKey": "AIzaSyDdFqa3HPR1yKpGHfCnu5DcvVxLugjkym0"
       }
     },
     "android": {
@@ -27,10 +27,15 @@
       "package": "com.civicfix.app",
       "config": {
         "googleMaps": {
-          "apiKey": "YOUR_ANDROID_GOOGLE_MAPS_KEY"
+          "apiKey": "AIzaSyDdFqa3HPR1yKpGHfCnu5DcvVxLugjkym0"
         }
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -50,6 +55,12 @@
           "cameraPermission": "Allow CivicFix to use your camera to take photos of issues."
         }
       ]
-    ]
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "37a4eae8-89d5-429e-b4a2-7069a4feaf4d"
+      }
+    }
   }
 }
